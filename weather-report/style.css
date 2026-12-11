@@ -1,0 +1,38 @@
+
+
+
+body {
+    text-align: center;
+    background-color: #e6f4ff;
+    padding: 40px;
+}
+
+h1{
+    color: #1673b1;
+}
+
+form{
+    margin: 20px;
+}
+input{
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+button{
+    padding: 10px 15px;
+    background-color: #1673b1;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#result{
+
+    padding: 20px;
+    margin: 30px auto;
+    color: black;
+    max-width: 350px;
+    border-radius: 10px;
+}
